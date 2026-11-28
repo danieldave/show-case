@@ -79,7 +79,7 @@
       <h3>Sample checks</h3><ul><li>the public endpoint shows nothing while every listing is a draft</li><li>admin auth, approve, bulk approve and reject</li><li>approved listings go public without private notes</li><li>past deadlines expire automatically</li><li>cron refuses a missing secret; the digest posts once a day</li><li>a failing AI key falls back to raw drafts instead of crashing</li><li>logout clears the session cookie</li></ul>
       <h3>Security &amp; privacy</h3>
       <ul><li class="sec">Row-level security on every table, with no public policies</li><li class="sec">Admin PIN compared as a hash. 12-hour HttpOnly cookie. 8 wrong tries lock the device for 15 minutes</li><li class="sec">CSP, HSTS, frame, referrer and permissions headers</li><li class="sec">Scam Radar removes phones, emails, links and wallets before anything is logged</li></ul>
-      <h3>Next release</h3><ul><li class="next">Publish the live URL</li><li class="next">Wire the API tests to npm test and CI</li></ul>
+      <h3>Next release</h3><ul><li class="next">Publish the live URL</li></ul>
     </div>
   </section>
 

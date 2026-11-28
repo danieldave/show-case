@@ -70,16 +70,16 @@
   </section>
 
   <section class="qasheet" aria-labelledby="h-qa-sheet">
-    <div class="stamp lg" aria-hidden="true"><span class="t">QA passed</span><span class="s">All OK</span><span class="u">content checks</span></div>
+    <div class="stamp lg" aria-hidden="true"><span class="t">QA passed</span><span class="s">14/14</span><span class="u">test suites</span></div>
     <div>
       <h2 id="h-qa-sheet">QA sheet</h2>
-      <p class="sr-only">QA passed: All OK content checks</p>
-      <span class="cmd">node test/ai.js</span>
-      <p>Every Prompt Lab example scores full marks (run 28 Nov 2026). Browser checks confirm that every Web Creator starter fails and every answer passes.</p>
+      <p class="sr-only">QA passed: 14/14 test suites</p>
+      <span class="cmd">npm test</span>
+      <p>One runner for the Prompt Lab checks, PHP-lite against real PHP, and 12 browser suites, each against a fresh local server (run 28 Nov 2026). Runs in CI on every push.</p>
       <h3>Sample checks</h3><ul><li>every AI-lab example prompt scores full marks</li><li>privacy filter catches phone numbers and email addresses</li><li>every Web Creator starter fails its mission tests</li><li>every Web Creator answer passes</li></ul>
       <h3>Security &amp; privacy</h3>
       <ul><li class="sec">CSP and HSTS headers</li><li class="sec">Per-IP rate limits on sign-in, progress and parent endpoints</li><li class="sec">Trainer PIN for admin and Content Studio</li></ul>
-      <h3>Next release</h3><ul><li class="next">One npm test runner for the 18 check scripts</li><li class="next">Untrack compiled files</li></ul>
+      <h3>Next release</h3><ul><li class="next">Untrack compiled files</li><li class="next">Publish one canonical live URL</li></ul>
     </div>
   </section>
 
