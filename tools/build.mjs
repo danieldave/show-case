@@ -173,7 +173,7 @@ ${header(base, true)}
         <div class="body">
           <div><span class="k">release</span> <span class="v">v2026.11.28</span> <span class="dim">“a new chapter”</span></div>
           <div><span class="k">author</span>&nbsp; olusoji · ogun state, ng</div>
-          <div class="add">frontend engineering <span class="dim">· 8 public products</span></div>
+          <div class="add">frontend engineering <span class="dim">· ${releases.length} public products</span></div>
           <div class="add">qa engineering <span class="dim">· ${allPublic} checks green</span></div>
           <div class="add">edtech delivery <span class="dim">· 3 schools, 4-year journey</span></div>
           <div class="add">creative direction <span class="dim">· 3 brands</span></div>
