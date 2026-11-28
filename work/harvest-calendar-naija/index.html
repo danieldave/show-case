@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harvest Calendar Naija: release notes · Olusoji</title>
+<meta name="description" content="Harvest Calendar Naija: When to plant and harvest 84 Nigerian crops in all 36 states and the FCT, with a live planting check and an AI Farm Doctor.">
+<meta name="author" content="Olusoji Daniel Ayoola">
+<link rel="canonical" href="https://danieldave.github.io/show-case/work/harvest-calendar-naija/">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Olusoji Daniel Ayoola · Release Notes">
+<meta property="og:title" content="Harvest Calendar Naija: release notes · Olusoji">
+<meta property="og:description" content="Harvest Calendar Naija: When to plant and harvest 84 Nigerian crops in all 36 states and the FCT, with a live planting check and an AI Farm Doctor.">
+<meta property="og:url" content="https://danieldave.github.io/show-case/work/harvest-calendar-naija/">
+<meta property="og:image" content="https://danieldave.github.io/show-case/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olusoji Daniel Ayoola, Release Notes: products shipped with their QA sheets">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/theme.js"></script>
+<script src="../../config.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Harvest Calendar Naija","description":"When to plant and harvest 84 Nigerian crops in all 36 states and the FCT, with a live planting check and an AI Farm Doctor.","url":"https://danieldave.github.io/show-case/work/harvest-calendar-naija/","image":"https://danieldave.github.io/show-case/assets/shots/harvest-calendar-naija-d.webp","creator":{"@type":"Person","name":"Olusoji Daniel Ayoola","url":"https://danieldave.github.io/show-case/"},"contributor":{"@type":"Organization","name":"ByteBusters team, Yewa College, Ilaro"},"isBasedOn":"https://github.com/danieldave/harvest-calendar-naija","sameAs":"https://harvest-calendar-naija.vercel.app","keywords":"Agriculture · Climate"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Olusoji, Release Notes, home">
+      <span class="mark" data-mark data-base="../../" aria-hidden="true">OD</span>
+      <span>Olusoji<small>Release notes</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../../index.html#releases">Releases</a>
+      <a href="../../index.html#private">Private builds</a>
+      <a href="../../index.html#teaching">Teaching</a>
+      <a href="../../index.html#design-system">Design system</a>
+      <a href="../../index.html#qa">How I QA</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme" type="button" aria-label="Dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17A8.5 8.5 0 0 0 12 3.5z" fill="currentColor" stroke="none"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#releases">← All releases</a></nav>
+  <section class="case-hero">
+    <div class="meta"><span class="pill ship">Shipped · v3</span><span class="pill">Agriculture · Climate</span></div>
+    <h1>Harvest Calendar Naija</h1>
+    <p class="lede">When to plant and harvest 84 Nigerian crops in all 36 states and the FCT, with a live planting check and an AI Farm Doctor.</p>
+    <div class="cta"><a class="btn primary" href="https://harvest-calendar-naija.vercel.app" target="_blank" rel="noopener noreferrer">Open live site <span class="arr" aria-hidden="true">↗</span></a><a class="btn" href="https://github.com/danieldave/harvest-calendar-naija" target="_blank" rel="noopener noreferrer">Source on GitHub <span class="arr" aria-hidden="true">↗</span></a></div>
+    <p class="mono">Live link as listed in the repo's README.</p>
+    <div class="case-shots">
+      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../../assets/shots/harvest-calendar-naija-d.webp" alt="Harvest Calendar Naija home page: Know when to plant and when to harvest in Nigeria, with a farm illustration" width="1200" height="755" decoding="async"></div>
+      <div class="phone"><img src="../../assets/shots/harvest-calendar-naija-m.webp" alt="Harvest Calendar Naija on a 390px-wide phone" width="390" height="844" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="sheet" aria-label="Release sheet">
+    <div><h2>Problem</h2><p>Rain patterns are shifting. A fixed planting calendar is no longer enough, and bad crop advice costs a whole season.</p></div>
+    <div><h2>Who it serves</h2><p>Smallholder farmers, agriculture students and families with gardens, in 17 Nigerian languages.</p></div>
+    <div><h2>What shipped</h2><ul><li>“Is it time to plant?” uses the last 14 days of rain, a 16-day forecast and soil moisture, then applies the onset rule (20 mm in 3 days) plus dry-spell, flood and heat checks</li><li>AI Farm Doctor checks our own disease list first and answers in the farmer's language</li><li>My state calendar, phone reminders (.ics) and a pest and disease guide</li><li>Weather for every state, with a 7-day rain total</li></ul></div>
+    <div><h2>Key decisions</h2><ul><li>It never gives chemical doses.</li><li>Our own disease list comes first and AI second, and it still works offline using the list.</li><li>Photo checks are built and tested but stay locked until they are ready.</li></ul></div>
+  </section>
+
+  <section class="qasheet" aria-labelledby="h-qa-sheet">
+    <div class="stamp lg" aria-hidden="true"><span class="t">QA passed</span><span class="s">40/40</span><span class="u">checks</span></div>
+    <div>
+      <h2 id="h-qa-sheet">QA sheet</h2>
+      <p class="sr-only">QA passed: 40/40 checks</p>
+      <span class="cmd">npm test</span>
+      <p>Plus 3 security checks. Both suites passed on 28 Nov 2026.</p>
+      <h3>Sample checks</h3><ul><li>one tidy weather row for every state, with a 7-day rain total</li><li>the weather page is in the sitemap; the personal My Farm page is not</li><li>only our own website may call the API</li><li>the translator refuses words that are not from our pages</li></ul>
+      <h3>Security &amp; privacy</h3>
+      <ul><li class="sec">Origin allow-list and daily spending fuse</li><li class="sec">Personal farm page kept out of search</li></ul>
+      <h3>Next release</h3><ul><li class="next">44px tap targets on chips</li><li class="next">Shared design tokens</li><li class="next">CSP header</li></ul>
+    </div>
+  </section>
+
+  <div class="notes" role="group" aria-label="Design notes"><span class="lab">Design notes</span><span>Editorial serif headline, like a farmer's almanac</span><span>Animated field scene, today's date and season up front</span><span>Big numbers for crops, states and languages</span></div>
+  <p class="credit"><b>Credits.</b> Student team: ByteBusters team at Yewa College, Ilaro (Odu'a Investment Foundation). My role: Centre Lead. I guided the student team: product direction, engineering support and QA.</p>
+
+  <nav class="pager" aria-label="More releases">
+    <a href="../../work/inflation-explainer/index.html"><small>← Previous</small><b>Inflation Explainer</b></a>
+    <a class="nx" href="../../work/apprentice-pathway-explorer/index.html"><small>Next →</small><b>Apprentice Pathways Explorer</b></a>
+  </nav>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Olusoji Daniel Ayoola · Ogun State, Nigeria</span>
+    <span>Hand-built: HTML, CSS and a little JavaScript. No trackers, no cookies.</span>
+    <span>Facts checked against each repo on 28 Nov 2026 · <a href="https://github.com/danieldave/show-case" target="_blank" rel="noopener noreferrer">Source</a></span>
+  </div>
+</footer>
+</body>
+</html>

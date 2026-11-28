@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Report Glow: release notes · Olusoji</title>
+<meta name="description" content="Report Glow: Rough notes in, and a polished report out, as an A4 PDF, WhatsApp text or a Word file.">
+<meta name="author" content="Olusoji Daniel Ayoola">
+<link rel="canonical" href="https://danieldave.github.io/show-case/work/report-glow/">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Olusoji Daniel Ayoola · Release Notes">
+<meta property="og:title" content="Report Glow: release notes · Olusoji">
+<meta property="og:description" content="Report Glow: Rough notes in, and a polished report out, as an A4 PDF, WhatsApp text or a Word file.">
+<meta property="og:url" content="https://danieldave.github.io/show-case/work/report-glow/">
+<meta property="og:image" content="https://danieldave.github.io/show-case/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olusoji Daniel Ayoola, Release Notes: products shipped with their QA sheets">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/theme.js"></script>
+<script src="../../config.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Report Glow","description":"Rough notes in, and a polished report out, as an A4 PDF, WhatsApp text or a Word file.","url":"https://danieldave.github.io/show-case/work/report-glow/","image":"https://danieldave.github.io/show-case/assets/shots/report-glow-d.webp","creator":{"@type":"Person","name":"Olusoji Daniel Ayoola","url":"https://danieldave.github.io/show-case/"},"keywords":"Productivity · Offline"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Olusoji, Release Notes, home">
+      <span class="mark" data-mark data-base="../../" aria-hidden="true">OD</span>
+      <span>Olusoji<small>Release notes</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../../index.html#releases">Releases</a>
+      <a href="../../index.html#private">Private builds</a>
+      <a href="../../index.html#teaching">Teaching</a>
+      <a href="../../index.html#design-system">Design system</a>
+      <a href="../../index.html#qa">How I QA</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme" type="button" aria-label="Dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17A8.5 8.5 0 0 0 12 3.5z" fill="currentColor" stroke="none"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#private">← All releases</a></nav>
+  <section class="case-hero">
+    <div class="meta"><span class="pill lock">Private code · case study</span><span class="pill">Productivity · Offline</span></div>
+    <h1>Report Glow</h1>
+    <p class="lede">Rough notes in, and a polished report out, as an A4 PDF, WhatsApp text or a Word file.</p>
+    <div class="cta"></div>
+    <p class="mono">The code is private. This page describes the product without copying it.</p>
+    <div class="case-shots">
+      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../../assets/shots/report-glow-d.webp" alt="Report Glow home page: rough notes in, a report that glows out, with notes becoming a formatted table" width="1200" height="755" decoding="async"></div>
+      <div class="phone"><img src="../../assets/shots/report-glow-m.webp" alt="Report Glow on a 390px-wide phone" width="390" height="844" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="sheet" aria-label="Release sheet">
+    <div><h2>Problem</h2><p>Weekly reports eat evenings. Notes are written one way, the template wants another, and the supervisor wants it on WhatsApp tonight and as a PDF on Friday.</p></div>
+    <div><h2>Who it serves</h2><p>Anyone who reports to someone: programme staff, trainers, interns and small teams.</p></div>
+    <div><h2>What shipped</h2><ul><li>Reads days, team names, status words, quantities and prices from notes typed the way you talk</li><li>Number boxes accept sums like 2 × 1500</li><li>A4 PDF where page breaks never split a row, WhatsApp text under the 4,096-character limit, and Word and CSV</li><li>Templates, history, and voice typing</li></ul></div>
+    <div><h2>Key decisions</h2><ul><li>No AI needed. Parsing is deterministic and works offline.</li><li>Built around how reporting really works locally: naira amounts, week-of-the-month labels and date ranges.</li><li>Every row stays editable. The tool proposes and the person decides.</li></ul></div>
+  </section>
+
+  <section class="qasheet" aria-labelledby="h-qa-sheet">
+    <div class="stamp spec lg" aria-hidden="true"><span class="t">Spec ✓</span><span class="s">3</span><span class="u">outputs</span></div>
+    <div>
+      <h2 id="h-qa-sheet">Spec sheet</h2>
+      <p class="sr-only">Specification: 3 outputs</p>
+      <span class="cmd">A4 PDF · WhatsApp · Word/CSV</span>
+      <p>Print-ready tables with the borders and headings of an office template. WhatsApp output stays under the platform's 4,096-character limit.</p>
+      
+      <h3>Security &amp; privacy</h3>
+      <ul><li class="sec">Everything stays in the browser</li><li class="sec">No server, no account</li></ul>
+      
+    </div>
+  </section>
+
+  <div class="notes" role="group" aria-label="Design notes"><span class="lab">Design notes</span><span>Two-pane maker: notes on the left, the live document on the right</span><span>Quiet UI so the document is the hero</span><span>Keyboard shortcuts for power users</span></div>
+  <p class="credit"><b>Credits.</b> Product, design, engineering and QA by Olusoji. The code is private; this page describes it without copying it.</p>
+
+  <nav class="pager" aria-label="More releases">
+    <a href="../../work/code-island/index.html"><small>← Previous</small><b>Code Island</b></a>
+    <a class="nx" href="../../work/siwes-quest/index.html"><small>Next →</small><b>SIWES Quest</b></a>
+  </nav>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Olusoji Daniel Ayoola · Ogun State, Nigeria</span>
+    <span>Hand-built: HTML, CSS and a little JavaScript. No trackers, no cookies.</span>
+    <span>Facts checked against each repo on 28 Nov 2026 · <a href="https://github.com/danieldave/show-case" target="_blank" rel="noopener noreferrer">Source</a></span>
+  </div>
+</footer>
+</body>
+</html>

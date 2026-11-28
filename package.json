@@ -1,0 +1,13 @@
+{
+  "name": "show-case",
+  "version": "2026.11.28",
+  "private": true,
+  "description": "Olusoji Daniel Ayoola · Release Notes portfolio. Static site, no build step needed to host.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

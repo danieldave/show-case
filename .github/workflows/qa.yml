@@ -1,0 +1,44 @@
+name: QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Links, a11y basics, privacy guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pages are up to date with tools/content.mjs
+        run: |
+          node tools/build.mjs
+          git diff --exit-code -- index.html 404.html work sitemap.xml robots.txt
+      - name: npm test
+        run: npm test
+
+  smoke:
+    name: Browser smoke (320 / 375 / 768 / 1366, light + dark)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: |
+          pip install playwright==1.48.0
+          python -m playwright install --with-deps chromium
+      - name: Smoke test
+        run: python tools/smoke.py

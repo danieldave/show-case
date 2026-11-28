@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LeadPilot: release notes · Olusoji</title>
+<meta name="description" content="LeadPilot: Every WhatsApp, DM or email enquiry gets scored, answered and followed up before it goes cold.">
+<meta name="author" content="Olusoji Daniel Ayoola">
+<link rel="canonical" href="https://danieldave.github.io/show-case/work/leadpilot/">
+<meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0b" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Olusoji Daniel Ayoola · Release Notes">
+<meta property="og:title" content="LeadPilot: release notes · Olusoji">
+<meta property="og:description" content="LeadPilot: Every WhatsApp, DM or email enquiry gets scored, answered and followed up before it goes cold.">
+<meta property="og:url" content="https://danieldave.github.io/show-case/work/leadpilot/">
+<meta property="og:image" content="https://danieldave.github.io/show-case/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olusoji Daniel Ayoola, Release Notes: products shipped with their QA sheets">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-display-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/theme.js"></script>
+<script src="../../config.js" defer></script>
+<script src="../../assets/js/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"LeadPilot","description":"Every WhatsApp, DM or email enquiry gets scored, answered and followed up before it goes cold.","url":"https://danieldave.github.io/show-case/work/leadpilot/","image":"https://danieldave.github.io/show-case/assets/shots/leadpilot-d.webp","creator":{"@type":"Person","name":"Olusoji Daniel Ayoola","url":"https://danieldave.github.io/show-case/"},"keywords":"AI lead intelligence · Small business"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Olusoji, Release Notes, home">
+      <span class="mark" data-mark data-base="../../" aria-hidden="true">OD</span>
+      <span>Olusoji<small>Release notes</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../../index.html#releases">Releases</a>
+      <a href="../../index.html#private">Private builds</a>
+      <a href="../../index.html#teaching">Teaching</a>
+      <a href="../../index.html#design-system">Design system</a>
+      <a href="../../index.html#qa">How I QA</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme" type="button" aria-label="Dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17A8.5 8.5 0 0 0 12 3.5z" fill="currentColor" stroke="none"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#private">← All releases</a></nav>
+  <section class="case-hero">
+    <div class="meta"><span class="pill lock">Private code · public trial</span><span class="pill">AI lead intelligence · Small business</span></div>
+    <h1>LeadPilot</h1>
+    <p class="lede">Every WhatsApp, DM or email enquiry gets scored, answered and followed up before it goes cold.</p>
+    <div class="cta"></div>
+    <p class="mono">The code is private. This page describes the product without copying it.</p>
+    <div class="case-shots">
+      <div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../../assets/shots/leadpilot-d.webp" alt="LeadPilot home page: Every enquiry scored, answered and followed up before it goes cold, beside a live pipeline example" width="1200" height="755" decoding="async"></div>
+      <div class="phone"><img src="../../assets/shots/leadpilot-m.webp" alt="LeadPilot on a 390px-wide phone" width="390" height="844" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="sheet" aria-label="Release sheet">
+    <div><h2>Problem</h2><p>Enquiries get buried in chats. Owners reply late, forget follow-ups, and cannot tell who is ready to buy.</p></div>
+    <div><h2>Who it serves</h2><p>Small businesses such as bakers, caterers, event planners, salons and schools, which lose sales in busy chats.</p></div>
+    <div><h2>What shipped</h2><ul><li>Public trial: paste a customer message and get a score, temperature, intent, budget signals, WhatsApp and email reply drafts, and a 3-step follow-up plan</li><li>Full system: WhatsApp (Twilio) and email (Resend) sending, follow-up scheduler, dashboard, Paystack and Lemon Squeezy checkout</li><li>A pipeline that extracts names, contacts, budget and interest, with an explainable score</li></ul></div>
+    <div><h2>Key decisions</h2><ul><li>The trial only analyses and drafts. Nothing is sent, and messages are not saved.</li><li>WhatsApp's 24-hour window is modelled: free text inside it, an approved template outside it, and a wa.me fallback when no template exists.</li><li>Payments go through Paystack or Lemon Squeezy, so card details never touch our servers.</li></ul></div>
+  </section>
+
+  <section class="qasheet" aria-labelledby="h-qa-sheet">
+    <div class="stamp lg" aria-hidden="true"><span class="t">QA passed</span><span class="s">44/44</span><span class="u">tests</span></div>
+    <div>
+      <h2 id="h-qa-sheet">QA sheet</h2>
+      <p class="sr-only">QA passed: 44/44 tests</p>
+      <span class="cmd">node --test</span>
+      <p>Payments, webhooks, follow-ups and WhatsApp sending. Passed on 28 Nov 2026.</p>
+      
+      <h3>Security &amp; privacy</h3>
+      <ul><li class="sec">HMAC-verified Paystack and Lemon Squeezy webhooks, compared in constant time, with tampered bodies rejected</li><li class="sec">Payments re-verified with the provider. Idempotent: a mismatched amount or plan never provisions</li><li class="sec">Twilio request signatures verified. Duplicate messages are stored once</li><li class="sec">Per-minute rate limit and daily cap per plan. Logs keep at most 500 characters of a message</li><li class="sec">Cron refuses to run when its secret is unset</li></ul>
+      
+    </div>
+  </section>
+
+  <div class="notes" role="group" aria-label="Design notes"><span class="lab">Design notes</span><span>Calm neutrals with one confident orange</span><span>A live “pipeline” terminal that shows the product thinking</span><span>Industry chips instead of borrowed client logos</span></div>
+  <p class="credit"><b>Credits.</b> Product, design, engineering and QA by Olusoji. The code is private; this page describes it without copying it.</p>
+
+  <nav class="pager" aria-label="More releases">
+    <a href="../../work/ask-olusoji/index.html"><small>← Previous</small><b>Ask Olusoji</b></a>
+    <a class="nx" href="../../work/code-island/index.html"><small>Next →</small><b>Code Island</b></a>
+  </nav>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Olusoji Daniel Ayoola · Ogun State, Nigeria</span>
+    <span>Hand-built: HTML, CSS and a little JavaScript. No trackers, no cookies.</span>
+    <span>Facts checked against each repo on 28 Nov 2026 · <a href="https://github.com/danieldave/show-case" target="_blank" rel="noopener noreferrer">Source</a></span>
+  </div>
+</footer>
+</body>
+</html>
