@@ -20,13 +20,13 @@ I'm a **frontend engineer, QA software engineer and creative director** in Ogun 
 | Product | What it does | QA |
 |---|---|---|
 | [**Unshaken**](https://github.com/danieldave/unshaken) | A free, no-sign-up board of verified scholarships, jobs and honest earning, with a scam checker | 10 API scenarios · RLS · hashed PIN + lockout |
+| [**TeachWave AI**](https://github.com/danieldave/Teach-Wave-AI) | Nigerian-format lesson notes, schemes of work and WAEC/NECO-style exams with offline CBT practice, on very little data | 52 tests + 212 browser checks · origin allow-list · daily cap |
 | [**Scam Shield**](https://github.com/danieldave/scam-shield) | Teaches students aged 9–17 to spot online scams. Offline checker, 124-page library | 164 checks + security |
 | [**Community Voice AI**](https://github.com/danieldave/community-voice-ai) | Turns a community problem into a formal letter. The user stays the author | 41 checks + security |
-| [**ByteBusters Studio & Journey**](https://github.com/danieldave/bytebusters-scratch-path) | Learning platform for 3 schools: Scratch track, Studio, 4-year Coding Journey, AI Journey | content checks · CSP · rate limits |
+| [**ByteBusters Studio & Journey**](https://github.com/danieldave/bytebusters-scratch-path) | Learning platform for 3 schools: Scratch track, Studio, 4-year Coding Journey, AI Journey | 14/14 test suites · CSP · rate limits |
 | [**Naija Career Compass AI**](https://github.com/danieldave/naija-career-compass-ai) | Three careers with real Nigerian routes, in 17 languages, with a gender-fairness audit | 20 checks |
-| [**Inflation Explainer**](https://github.com/danieldave/inflation-explainer) | Nigerian price changes in plain English, using NBS figures and your own price diary | 17 checks + security |
 
-<sub>Scam Shield, Community Voice AI, Naija Career Compass AI and Inflation Explainer were built by the ByteBusters team at Yewa College, Ilaro. I guided the team as Centre Lead (product direction, engineering support and QA). Every test count above is from running each repo's own suite on 28 Nov 2026.</sub>
+<sub>Scam Shield, Community Voice AI and Naija Career Compass AI were built by the ByteBusters team at Yewa College, Ilaro. I guided the team as Centre Lead (product direction, engineering support and QA). Every test count above is from running each repo's own suite on 28 Nov 2026.</sub>
 
 ### How I build
 

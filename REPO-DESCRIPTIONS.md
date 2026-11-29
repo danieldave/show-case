@@ -45,6 +45,6 @@ Live URLs are the ones listed in each repo's README. Open each one first to conf
 
 ## Pin these six on your profile
 
-Profile → **Customize your pins** → tick: `unshaken`, `scam-shield`, `community-voice-ai`, `bytebusters-scratch-path`, `naija-career-compass-ai`, `inflation-explainer`.
+Profile → **Customize your pins** → tick: `unshaken`, `Teach-Wave-AI`, `bytebusters-scratch-path`, `scam-shield`, `community-voice-ai`, `naija-career-compass-ai`.
 
 GitHub allows exactly six pins. Leave `show-case` out of the pins and link it from the profile README instead.
