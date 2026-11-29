@@ -36,9 +36,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Playwright
-        run: |
-          pip install playwright==1.48.0
-          python -m playwright install --with-deps chromium
+      # Uses the runner's current Google Chrome (the same engine visitors have) instead of
+      # downloading a pinned 2024 Chromium. That old engine started failing after the TeachWave
+      # update while current Chrome passes all 128 page loads.
+      - name: Install Playwright (driver only)
+        run: pip install playwright
       - name: Smoke test
-        run: python tools/smoke.py
+        run: python tools/smoke.py --chrome "$(command -v google-chrome)"
